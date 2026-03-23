@@ -1,0 +1,15 @@
+{
+  "claude_path": "/Users/YOUR_USERNAME/.local/bin/claude",
+  "bet_log_path": "/Users/YOUR_USERNAME/nba-analyst/data/bet_log.json",
+  "monitor_log_path": "/Users/YOUR_USERNAME/nba-analyst/data/monitor.log",
+  "max_budget_per_monitor_run_usd": 0.05,
+  "betting": {
+    "min_edge_pct": 3.0,
+    "stop_loss_pct": 50,
+    "take_profit_multiplier": 2.0,
+    "safe_leg_max_pct": 85,
+    "risk_leg_max_pct": 25,
+    "min_shares": 5,
+    "min_notional_usd": 1.00
+  }
+}

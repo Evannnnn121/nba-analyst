@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.nba-analyst.monitor</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>INSTALL_PATH/scripts/monitor.sh</string>
+    </array>
+
+    <key>StartInterval</key>
+    <integer>60</integer>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>INSTALL_PATH/data/monitor.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>INSTALL_PATH/data/monitor_err.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:CLAUDE_DIR</string>
+        <key>HOME</key>
+        <string>HOME_PATH</string>
+        <key>BET_LOG_PATH</key>
+        <string>INSTALL_PATH/data/bet_log.json</string>
+        <key>MONITOR_LOG_PATH</key>
+        <string>INSTALL_PATH/data/monitor.log</string>
+        <key>CLAUDE_PATH</key>
+        <string>CLAUDE_BIN</string>
+    </dict>
+</dict>
+</plist>
